@@ -5,7 +5,8 @@
 [![reward](https://make.fun/badge/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e/mzyttkx/tiny-rle-entry/reward.svg)](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e)
 
 Tiny RLE: run-length encodes each input line (AAABBC -> 3A2B1C) in one
-golfed line of Node.js. Reads /input/<id>.in, writes /output/<id>.out.
+golfed line of Node.js (190 bytes). Reads /input/<id>.in, writes
+/output/<id>.out, one encoded line per input line.
 
 ## Run it
 
